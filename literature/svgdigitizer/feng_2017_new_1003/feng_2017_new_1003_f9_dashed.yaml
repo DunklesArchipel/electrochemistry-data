@@ -58,12 +58,11 @@ system:
       crystallographicOrientation: POSC
       source:
         manufacturer: homemade
-        comment: The electrode was prepared by melting the tip of a thin Pt wire (Alfa Aesar, 0.0508 mm diameter, 99.99 %) in a hydrogen flame.
+        comment: Made from a thin Pt wire (Alfa Aesar, 0.0508 mm diameter, 99.99 %).
+      comment: The tip of the wire was melted in a hydrogen flame and then annealed in a methane flame continuously for 24 to 48 h.
       shape:
         type: sphere
       preparationProcedure:
-        steps:
-          - Annealed in a methane flame continuously for 24 to 48 h.
         references:
           - https://doi.org/10.1016/s0022-0728(03)00336-x
   electrochemicalCell:

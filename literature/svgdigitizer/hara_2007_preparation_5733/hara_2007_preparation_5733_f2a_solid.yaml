@@ -58,12 +58,9 @@ system:
       source:
         manufacturer: homemade
         comment: The bead was made from a Pd wire (99.999 %, Goodfellows).
+      comment: The Pd wire was etched in aqua regia, rinsed with Milli-Q water and dried. A liquid bead was formed with an electron beam in a vacuum chamber. The bead was polished to achieve the desired surface orientation. The freshly prepared electrode was annealed inductively for 6 h at 900 °C in 5N argon.
       preparationProcedure:
         steps:
-          - Pd wire etched in aqua regia, rinsed with Milli-Q water and dried.
-          - Forming of liquid bead by using an electron beam in a vacuum chamber.
-          - Polishing of the bead to achieve the desired surface orientation.
-          - Inductive annealed for 6h at 900 °C in 5N argon.
           - 15 min inductive annealing before each measurement.
   electrochemicalCell:
     type: three compartment glass cell
